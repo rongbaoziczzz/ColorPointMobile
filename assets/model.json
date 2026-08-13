@@ -1,0 +1,46 @@
+{
+  "name": "真实颜色定量模型",
+  "version": "2.0-calibrated-20260808",
+  "unit": "ng/mL",
+  "nameEn": "Real color quantification model",
+  "status": "真实标定 · 128样本 · R²=0.988",
+  "statusEn": "Calibrated · 128 samples · R²=0.988",
+  "modelType": "ridge_linear",
+  "ridgeAlpha": 0.001,
+  "intercept": 105.84613079566816,
+  "coefficients": [
+    2.818275929054361,
+    -0.8841117728520511,
+    25.682251349407384,
+    -8.524472957442025,
+    11.092566946682593,
+    1.645414203695706,
+    -698.4789287324016,
+    551.2305512999785,
+    7250.517239126864,
+    -224.15768910913204,
+    88.89109421231619,
+    -6126.423920239584,
+    -100.06076880789172,
+    16.10136799201197,
+    61.45196549590258,
+    40.26609113635857,
+    44.824055291985744,
+    -35.41410251368053
+  ],
+  "featureNames": [
+    "meanR", "meanG", "meanB", "stdR", "stdG", "stdB",
+    "meanH", "meanS", "meanI", "stdH", "stdS", "stdI",
+    "meanLabL", "meanLabA", "meanLabB", "stdLabL", "stdLabA", "stdLabB"
+  ],
+  "trainingSamples": 128,
+  "targetLevels": 26,
+  "validation": {
+    "method": "5-fold leave-concentration-level-out",
+    "rmse": 16.397810222722512,
+    "mae": 10.645405909600283,
+    "r2": 0.9876661347720899
+  },
+  "minimum": 5.0,
+  "maximum": 500.0
+}

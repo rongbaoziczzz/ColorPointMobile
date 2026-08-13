@@ -1,0 +1,6 @@
+# Copy this file to key.properties and replace the placeholder values locally.
+# Never commit key.properties or the keystore file.
+storePassword=replace-with-local-secret
+keyPassword=replace-with-local-secret
+keyAlias=colorpoint-release
+storeFile=release-key.jks
